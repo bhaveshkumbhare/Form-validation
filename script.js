@@ -80,8 +80,8 @@ function formatFieldName(input){
 function showError(input,massage){
     const formGroup = input.parentElement;
     formGroup.className = "form-group error";
-    const small = formGroup.querySelector("small");
-    small.innerText = massage;
+    const span = formGroup.querySelector("span");
+    span.innerText = massage;
 }
 function showSuccess(input){
     const formGroup = input.parentElement;
